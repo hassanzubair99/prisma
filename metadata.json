@@ -1,0 +1,6 @@
+{
+  "name": "Prisma",
+  "description": "Creative studio landing page for Prisma.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
